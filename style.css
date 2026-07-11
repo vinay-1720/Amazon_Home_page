@@ -25,9 +25,7 @@
     background-position:center;
     width:100%;
     height:50px;
-    margin-left:2px;
-
-    
+    margin-left:2px;  
 }
 .border{
     border:2px solid transparent;
@@ -246,4 +244,44 @@ ul p{
 }
 ul{
     margin-top:20px;
+}
+
+.footer-panel3{
+    background-color:#222f3d;
+    color:white;
+    border-top:0.5px solid white;
+    height:70px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo2{
+    background-image:url("amazon-logo.jpg");
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position:center;
+    width:100%;
+    height:50px;
+    margin-left:2px; 
+    width:100px;
+}
+.footer-panel4{
+    height:78px;
+    background-color:#131A22;
+    color:white;
+    
+}
+.footer-pages{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:0.9rem;
+    padding-top: 25px;
+}
+.footer-copy{
+    display:flex;
+    padding-top:5px;
+    justify-content: center;
+    align-items: center;
+    font-size:0.9rem;
 }
