@@ -210,3 +210,40 @@ span{
 .box-content p{
     color:#007185;
 }
+
+/** footer **/
+
+
+footer{
+    margin-top: 15px;
+}
+
+
+.footer-panel{
+    background-color:#374758;
+    color:white;
+    height:50px;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    font-size:0.9rem;
+}
+.footer-panel2{
+    background-color:#222f3d;
+    display:flex;
+    color:white;
+    height:300px;
+    justify-content: space-evenly;
+}
+ul a{
+    display:block;
+    font-size:0.85rem;  
+    margin-top:10px;
+    color:#dddddd;
+}
+ul p{
+    font-weight:500;
+}
+ul{
+    margin-top:20px;
+}
