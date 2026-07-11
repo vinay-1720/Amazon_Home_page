@@ -1,7 +1,8 @@
 *{
-    margin:0px;
-    font-family: Arial;
-    border:border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
 }
 .navbar{
     height:60px;
@@ -109,4 +110,58 @@ span{
 .nav-cart{
     font-size:0.85rem;
     font-weight:700;
+}
+
+/** Panel **/
+.panel{
+    height:40px;
+    background-color:#222f3d;
+    display:flex;
+    color:white;
+    align-items:center;
+    justify-content: space-evenly;
+}
+.panel-options{
+    display:flex;
+    display:inline-block;
+    width:80%;
+    font-size:0.85rem;
+}
+.panel-all{
+    display:flex;
+    align-items:center;
+    padding:8px 9px;
+}
+
+.panel-options p {
+    display: inline-block;
+    margin-left:15px;
+    font-weight: 500;
+    
+}
+.panel-deals{
+    font-size:0.9rem;
+    font-weight:700;
+}
+
+
+/** hero-senction **/
+.hero-section{
+    height:600px;
+    background-image:url('/amazon1.jpg');
+    background-size:cover;
+
+}
+.hero-msg{
+    background-color: white;
+    color:#0f1111;
+    height:40px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-size:0.85rem;
+}
+.hero-msg a{
+    color:#007185;
+    
 }
